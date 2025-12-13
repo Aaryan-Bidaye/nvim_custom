@@ -26,7 +26,6 @@
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
-require 'theme'
 require 'ui'
 require 'autocmd'
 require 'keymaps'
@@ -841,6 +840,7 @@ require('lazy').setup({
     },
   },
 })
+require 'ntheme'
 require('coderunner').setup {
   -- "float" or "split"
   terminal = 'split',
