@@ -59,7 +59,7 @@ hi('ColorColumn', { bg = p.overlay })
 
 hi('VertSplit', { fg = p.overlay, bg = p.bg })
 
-hi('StatusLine', { fg = p.fg, bg = p.surface })
+hi('StatusLine', { fg = p.bg, bg = p.fg })
 hi('StatusLineNC', { fg = p.subtle, bg = p.surface })
 --hi('MsgArea', { fg = p.bg, bg = p.green })
 
